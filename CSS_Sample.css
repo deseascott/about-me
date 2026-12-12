@@ -1,0 +1,202 @@
+/* The main colors and font for the website */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    background-color: lightpink;
+}
+
+/* Keep the content centered with space around it */
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.site-header {
+    background-color: #ffe4ef;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+#page-title {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: deeppink;
+    margin: 10px;
+}
+
+.tagline {
+    padding: 8px;
+    margin: 10px;
+}
+
+/* Pictures on the edges and text in the middle */
+.magazine-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin: 20px 0;
+    background-color: #fff5f9;
+    border-radius: 12px;
+}
+
+.side-photo {
+    width: 24%;
+    height: 300px;
+    object-fit: cover;
+    border: 4px solid deeppink;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.middle-text {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    margin: 5px;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: purple;
+    margin: 10px 0;
+    padding: 5px;
+}
+
+.body-text {
+    font-size: 17px;
+    line-height: 1.6;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.highlight {
+    color: deeppink;
+    font-weight: bold;
+}
+
+/* The two boxes always stay side by side */
+.boxes-section {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    padding: 10px 0;
+}
+
+.info-box {
+    flex: 1;
+    min-width: 0;
+    padding: 18px;
+    margin: 0;
+    border-radius: 12px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+.favorites-box {
+    background-color: #ffc1d9;
+}
+
+.interests-box {
+    background-color: #e6d0f2;
+}
+
+.favorites-list {
+    padding: 10px 10px 10px 30px;
+    margin: 10px 0;
+}
+
+.favorite-item {
+    padding: 5px;
+    margin: 5px 0;
+}
+
+/* Smaller text and pictures when the screen gets narrow */
+@media (max-width: 650px) {
+    #page-title { font-size: 34px; }
+    .page { padding: 8px; }
+    .magazine-section { gap: 5px; padding: 6px; }
+    .side-photo { width: 21%; height: 190px; border-width: 2px; }
+    .middle-text { padding: 3px; margin: 0; }
+    .section-title { font-size: 17px; }
+    .body-text { font-size: 13px; padding: 3px; }
+    .boxes-section { gap: 8px; }
+    .info-box { padding: 8px; }
+    .favorites-list { padding-left: 20px; }
+}
+
+/* Mini Project 3 */
+
+.fun-facts-section {
+    background: linear-gradient(135deg, #fce1eb, #fff5f8);
+    border: 1px solid #eab7cb;
+    border-radius: 20px;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.fact-decoration {
+    color: #b84e7c;
+    font-size: 25px;
+    margin: 0;
+}
+
+.fact-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #a34b71;
+}
+
+.fact-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    min-height: 90px;
+}
+
+#factNumber {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a34b71;
+}
+
+#funFact {
+    font-size: 18px;
+    color: #63243e;
+    line-height: 1.5;
+}
+
+.fact-note {
+    font-size: 12px;
+    color: #90536b;
+}
+
+.vcu-section {
+    text-align: center;
+    padding: 25px 15px 40px;
+}
+
+.vcu-button {
+    display: inline-block;
+    background-color: #9d3b65;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.vcu-button:hover {
+    background-color: #63243e;
+}

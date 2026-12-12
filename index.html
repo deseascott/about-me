@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About DeSéa</title>
+    <link rel="stylesheet" href="CSS_Sample.css">
+</head>
+<body>
+    <div class="page">
+        <header class="site-header">
+            <h1 id="page-title">About DeSéa</h1>
+            <p class="tagline">A little about me, my interests, and my goals</p>
+        </header>
+
+        <main>
+            <section class="magazine-section">
+                <img class="side-photo" src="travel.png" alt="Travel memory with my girlfriend">
+                <div class="middle-text">
+                    <h2 class="section-title">Get to Know Me</h2>
+                    <p class="body-text">Hi! My name is DeSéa. I am a student at VCU studying Interdisciplinary Studies with concentrations in Computer Science and Entrepreneurship. I enjoy <span class="highlight">traveling</span>, trying new things, and spending time with the people I love.</p>
+                </div>
+                <img class="side-photo" src="IMG_2598.jpeg" alt="Pink sunset over the water">
+            </section>
+
+            <section class="boxes-section">
+                <div class="info-box favorites-box">
+                    <h2 class="section-title">My Favorite Things</h2>
+                    <ul class="favorites-list">
+                        <li class="favorite-item">Food: Mac and cheese and chicken</li>
+                        <li class="favorite-item">Color: Pink</li>
+                        <li class="favorite-item">Place: The airport</li>
+                        <li class="favorite-item">Activity: Traveling</li>
+                        <li class="favorite-item">Hanging out with my girlfriend</li>
+                    </ul>
+                </div>
+                <div class="info-box interests-box">
+                    <h2 class="section-title">Why I Am Interested in This Course</h2>
+                    <p class="body-text">I am interested in this course because I want to learn more about web development and understand how websites are built. I want to improve my skills with HTML, CSS, and JavaScript and become more comfortable with coding. I also want to be able to use what I learn in this course to create my own websites and projects.</p>
+                </div>
+            </section>
+
+            <section class="magazine-section second-section">
+                <img class="side-photo" src="IMG_2188.jpeg" alt="Sunset from an airplane window">
+                <div class="middle-text">
+                    <h2 class="section-title">My Dream Job</h2>
+                    <p class="body-text">My dream job is to become a <span class="highlight">web or app developer</span>. I want a career where I can use both technology and creativity to build websites and applications that people can actually use. I would also like to have a flexible or remote position and eventually use my experience to build projects and businesses of my own.</p>
+                    <h2 class="section-title">One of My Favorite Things</h2>
+                    <p class="body-text">Traveling is one of my favorite things to do. I love seeing new places and making memories.</p>
+                </div>
+                <img class="side-photo" src="IMG_2598.jpeg" alt="Waterfront view at sunset">
+            </section>
+
+            <!-- Mini Project 3 -->
+
+            <section class="fun-facts-section">
+                <p class="fact-decoration">✧ ♡ ✧</p>
+                <p class="fact-label">A LITTLE MORE ABOUT ME</p>
+                <h2 class="section-title">Beyond the Basics</h2>
+
+                <div class="fact-card">
+                    <p id="factNumber">FUN FACT 1 / 4</p>
+                    <p id="funFact">My favorite color is pink.</p>
+                </div>
+
+                <p class="fact-note">A new fact appears every 5 seconds</p>
+            </section>
+
+            <section class="vcu-section">
+                <h2 class="section-title">Where I'm Building My Future</h2>
+                <p>Virginia Commonwealth University</p>
+                <a class="vcu-button" href="https://www.vcu.edu/" target="_blank" rel="noopener noreferrer">
+                    Explore VCU ↗
+                </a>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        let facts = [
+            "My favorite color is pink.",
+            "The airport is one of my favorite places.",
+            "My favorite foods are mac and cheese and chicken.",
+            "I want to become a web or app developer."
+        ];
+
+        let index = 0;
+
+        setInterval(function() {
+            index = (index + 1) % facts.length;
+
+            document.getElementById("funFact").textContent = facts[index];
+
+            document.getElementById("factNumber").textContent =
+                "FUN FACT " + (index + 1) + " / " + facts.length;
+
+        }, 5000);
+    </script>
+</body>
+</html>
+
